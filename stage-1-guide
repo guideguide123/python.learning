@@ -1,1 +1,7 @@
+base = ["12345", "12346", "12347"] #list
+pass_user = input("Enter password for the user:")
 
+for i in range(len(base)):
+    if i == pass_user:
+    print(f"you are correct - iter {i + 1}")
+    break
